@@ -1,1 +1,15 @@
 .DS_Store
+.ipynb_checkpoints/
+.venv/
+
+# Downloaded eICU tables
+Data/*.csv
+Data/*.csv.gz
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+LaTeX Source Folder/main.pdf
